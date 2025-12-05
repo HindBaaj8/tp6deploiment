@@ -1,0 +1,383 @@
+
+
+/* ----------- Global ----------- */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: #f9f9fb;
+  margin: 0;
+  padding: 0;
+  color: #333;
+}
+
+.main-page {
+  max-width: 1200px;
+  margin: 30px auto;
+  padding: 0 20px;
+}
+
+/* ----------- Header Bar ----------- */
+.header-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-bottom: 30px;
+}
+
+.header-bar h1 {
+  margin: 0;
+  font-size: 2rem;
+  color: #4a4a4a;
+  flex-shrink: 0;
+}
+
+.header-bar .filter {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.header-bar .filter input,
+.header-bar .filter select {
+  padding: 8px 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+  outline: none;
+}
+
+.header-bar .btn-create {
+  background-color: #4a90e2;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: all 0.2s ease;
+}
+
+.header-bar .btn-create:hover {
+  background-color: #357ab8;
+}
+/* Filter*/
+.filtre input[type="text"]{
+ 
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+  margin-bottom: 12px;
+  box-sizing: border-box;
+}
+
+.filtre  select{
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+  margin-bottom: 12px;
+  box-sizing: border-box;
+}
+
+
+/* -----------  Cards & Aide ----------- */
+.aa {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+/* Main cards section */
+.recipe-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 20px;
+  flex: 3;
+}
+
+/* Aide section */
+.aide {
+  flex: 1;
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.05);
+  min-width: 250px;
+}
+
+/* -----------  Cards ----------- */
+.carte-recette {
+  background: #ffffff;
+  border-radius: 15px;
+  padding: 15px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+}
+
+.carte-recette:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.15);
+}
+
+.image-recette {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 12px;
+  margin-bottom: 12px;
+  transition: transform 0.3s ease;
+}
+
+.carte-recette:hover .recipe-img {
+  transform: scale(1.05);
+}
+
+.carte-recette h3 {
+  margin: 0 0 6px 0;
+  font-size: 1.3rem;
+  font-weight: 600;
+  color: #2c3e50;
+}
+
+.categorie {
+  background: #d6eaff;
+  color: #7cb0e4;
+  padding: 5px 12px;
+  border-radius: 15px;
+  font-size: 12px;
+  display: inline-block;
+  margin-bottom: 10px;
+}
+
+.ingredients {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 10px;
+  border: 10px ;
+  border-radius: 10px;
+}
+
+
+.carte-recette p {
+  margin: 4px 0;
+  font-size: 13px;
+  color: #555;
+}
+
+.difficulty {
+  font-weight: 600;
+  color: #e67e22;
+}
+
+/* ----------- Action Buttons ----------- */
+.actions {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 12px;
+  gap: 6px;
+}
+
+.actions button {
+  flex: 1;
+  padding: 8px 0;
+  border-radius: 12px;
+  font-size: 13px;
+  border: none;
+  cursor: pointer;
+  font-weight: 500;
+  transition: all 0.2s ease;
+}
+
+
+.actions button:hover {
+  opacity: 0.9;
+}
+
+/* ----------- Pagination ----------- */
+.pagination {
+  margin: 20px 0;
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.pagination button {
+  background-color: #4a90e2;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.pagination button:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+
+.pagination span {
+  font-weight: bold;
+  font-size: 14px;
+}
+
+
+
+
+/* ----------- Modal général ----------- */
+.modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 100;
+  padding: 15px;
+  box-sizing: border-box;
+}
+
+.modal-content {
+  background: #fff;
+  width: 100%;
+  max-width: 500px;
+  border-radius: 20px;
+  padding: 25px 30px;
+  max-height: 90vh;
+  overflow-y: auto;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.modal-content h2 {
+  margin: 0 0 10px 0;
+  text-align: center;
+  color: #2c3e50;
+}
+
+/* Inputs et textarea */
+.modal-content input[type="text"],
+.modal-content input[type="file"],
+.modal-content select,
+.modal-content textarea,
+.modal-content input[type="range"] {
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+  margin-bottom: 12px;
+  box-sizing: border-box;
+}
+
+.modal-content textarea {
+  resize: vertical;
+  min-height: 80px;
+}
+
+/* Ligne ingrédient */
+.ligne-ingredient {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.ligne-ingredient input {
+  flex: 1;
+}
+
+.ligne-ingredient button {
+  padding: 6px 10px;
+  background-color: #e74c3c;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 12px;
+  transition: all 0.2s ease;
+}
+
+.ligne-ingredient button:hover {
+  opacity: 0.85;
+}
+
+/* Bouton ajouter ingrédient */
+.modal-content > button[type="button"] {
+  background-color: #3498db;
+  color: #fff;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 12px;
+  cursor: pointer;
+  font-size: 13px;
+  align-self: flex-start;
+  transition: all 0.2s ease;
+}
+
+
+
+/* Range et label */
+.modal-content label {
+  font-size: 14px;
+  font-weight: 500;
+  margin-bottom: 4px;
+  display: block;
+  color: #2c3e50;
+}
+
+/* Actions du formulaire */
+.modal-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.modal-actions button {
+  padding: 8px 15px;
+  border-radius: 12px;
+  border: none;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+  transition: all 0.2s ease;
+}
+
+.modal-actions button[type="submit"] {
+  background-color: #4a90e2;
+  color: white;
+}
+
+.modal-actions button[type="submit"]:hover {
+  background-color: #357ab8;
+}
+
+.modal-actions button[type="button"] {
+  background-color: #ccc;
+  color: #333;
+}
+
+.modal-actions button[type="button"]:hover {
+  background-color: #b3b3b3;
+}
+
+
+.active-link {
+  color: rgb(205, 109, 235);
+  font-weight: bold;
+}
+
+.inactive-link {
+  color: black;
+}
