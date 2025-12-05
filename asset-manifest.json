@@ -1,7 +1,7 @@
 {
   "files": {
     "main.css": "/tp6deploiment/static/css/main.22102492.css",
-    "main.js": "/tp6deploiment/static/js/main.7bf09f79.js",
+    "main.js": "/tp6deploiment/static/js/main.16cae17f.js",
     "static/js/453.38104a20.chunk.js": "/tp6deploiment/static/js/453.38104a20.chunk.js",
     "static/media/Salade.jpg": "/tp6deploiment/static/media/Salade.53a1143bae6ee94bdfb8.jpg",
     "static/media/Pizza.jpg": "/tp6deploiment/static/media/Pizza.a8b6167fb87ad9d9f223.jpg",
@@ -10,11 +10,11 @@
     "static/media/Banane_Fraise.jpg": "/tp6deploiment/static/media/Banane_Fraise.c82b6d61f8dbc5453622.jpg",
     "index.html": "/tp6deploiment/index.html",
     "main.22102492.css.map": "/tp6deploiment/static/css/main.22102492.css.map",
-    "main.7bf09f79.js.map": "/tp6deploiment/static/js/main.7bf09f79.js.map",
+    "main.16cae17f.js.map": "/tp6deploiment/static/js/main.16cae17f.js.map",
     "453.38104a20.chunk.js.map": "/tp6deploiment/static/js/453.38104a20.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.22102492.css",
-    "static/js/main.7bf09f79.js"
+    "static/js/main.16cae17f.js"
   ]
 }
